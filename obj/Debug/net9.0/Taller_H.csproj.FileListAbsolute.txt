@@ -1,0 +1,14 @@
+C:\Users\Yamile\Taller_H\bin\Debug\net9.0\Taller_H.exe
+C:\Users\Yamile\Taller_H\bin\Debug\net9.0\Taller_H.deps.json
+C:\Users\Yamile\Taller_H\bin\Debug\net9.0\Taller_H.runtimeconfig.json
+C:\Users\Yamile\Taller_H\bin\Debug\net9.0\Taller_H.dll
+C:\Users\Yamile\Taller_H\bin\Debug\net9.0\Taller_H.pdb
+C:\Users\Yamile\Taller_H\obj\Debug\net9.0\Taller_H.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yamile\Taller_H\obj\Debug\net9.0\Taller_H.AssemblyInfoInputs.cache
+C:\Users\Yamile\Taller_H\obj\Debug\net9.0\Taller_H.AssemblyInfo.cs
+C:\Users\Yamile\Taller_H\obj\Debug\net9.0\Taller_H.csproj.CoreCompileInputs.cache
+C:\Users\Yamile\Taller_H\obj\Debug\net9.0\Taller_H.dll
+C:\Users\Yamile\Taller_H\obj\Debug\net9.0\refint\Taller_H.dll
+C:\Users\Yamile\Taller_H\obj\Debug\net9.0\Taller_H.pdb
+C:\Users\Yamile\Taller_H\obj\Debug\net9.0\Taller_H.genruntimeconfig.cache
+C:\Users\Yamile\Taller_H\obj\Debug\net9.0\ref\Taller_H.dll
